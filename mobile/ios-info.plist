@@ -1,0 +1,48 @@
+<!-- Configuraciones recomendadas para Info.plist (iOS) -->
+<!-- Añade estas entradas en ios/App/App/Info.plist -->
+
+<!-- Descripción para el usuario de por qué necesitas permisos -->
+<key>NSCameraUsageDescription</key>
+<string>La app necesita acceso a la cámara para compartir versículos.</string>
+
+<key>NSPhotoLibraryUsageDescription</key>
+<string>La app necesita acceso a tus fotos para compartir imágenes de versículos.</string>
+
+<key>NSPhotoLibraryAddUsageDescription</key>
+<string>La app necesita acceso para guardar imágenes de versículos.</string>
+
+<!-- Permitir HTTP para desarrollo local -->
+<!-- Eliminar en producción -->
+<key>NSAppTransportSecurity</key>
+<dict>
+    <key>NSAllowsArbitraryLoads</key>
+    <true/>
+    <!-- O más específico para localhost: -->
+    <key>NSExceptionDomains</key>
+    <dict>
+        <key>localhost</key>
+        <dict>
+            <key>NSExceptionAllowsInsecureHTTPLoads</key>
+            <true/>
+        </dict>
+    </dict>
+</dict>
+
+<!-- Status Bar -->
+<key>UIStatusBarStyle</key>
+<string>UIStatusBarStyleLightContent</string>
+
+<!-- Orientaciones soportadas -->
+<key>UISupportedInterfaceOrientations</key>
+<array>
+    <string>UIInterfaceOrientationPortrait</string>
+    <string>UIInterfaceOrientationLandscapeLeft</string>
+    <string>UIInterfaceOrientationLandscapeRight</string>
+</array>
+
+<!-- Solo portrait en iPhone -->
+<key>UISupportedInterfaceOrientations~iphone</key>
+<array>
+    <string>UIInterfaceOrientationPortrait</string>
+</array>
+

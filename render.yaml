@@ -1,0 +1,17 @@
+services:
+  - type: web
+    name: biblia-inteligente-api
+    env: python
+    plan: free  # 100% GRATIS (se duerme después de 15 min sin uso)
+    buildCommand: |
+      pip install -r backend/requirements.txt
+    startCommand: cd backend && uvicorn app.main:app --host 0.0.0.0 --port $PORT
+    envVars:
+      - key: PYTHON_VERSION
+        value: 3.11.0
+      - key: USE_FREE_IA
+        value: false
+      - key: PORT
+        value: 10000
+      # OPENAI_API_KEY: Configura manualmente en el dashboard de Render si usas OpenAI
+

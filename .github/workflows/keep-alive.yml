@@ -1,0 +1,27 @@
+# GitHub Action para mantener tu app de Render despierta (gratis)
+# Hace ping cada 14 minutos para evitar que se duerma
+
+name: Keep Render App Alive
+
+on:
+  schedule:
+    # Cada 14 minutos (Render duerme después de 15 min)
+    - cron: '*/14 * * * *'
+  workflow_dispatch: # Permite ejecutar manualmente
+
+jobs:
+  ping:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Ping API
+        run: |
+          curl -f https://biblia-inteligente-api.onrender.com/health || echo "App dormida, despertando..."
+          
+      - name: Wait and check again
+        run: |
+          sleep 30
+          curl -f https://biblia-inteligente-api.onrender.com/health && echo "App despierta!"
+
+# NOTA: Cambia "biblia-inteligente-api" por el nombre de tu app en Render
+# Esto es OPCIONAL - si no te molesta que se duerma, borra este archivo
+

@@ -1,0 +1,71 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+venv/
+env/
+ENV/
+.venv
+
+# Node
+node_modules/
+dist/
+dist-ssr/
+*.local
+
+# Environment variables
+.env
+.env.local
+.env.*.local
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Data files (large)
+backend/app/data/bible_rvr1909.json
+backend/app/data/bible_split/
+
+# Input files (large)
+scripts/input/*.xml
+scripts/input/*.usfm
+scripts/input/*.usfx
+
+# Keep .gitkeep
+!scripts/input/.gitkeep
+
+# Mobile builds (Capacitor)
+frontend/android/
+frontend/ios/
+frontend/.capacitor/
+
+# Mobile keystores y certificados (¡NO SUBIR!)
+*.keystore
+*.jks
+key.properties
+*.p12
+*.mobileprovision
+*.cer
+
+# APK/AAB/IPA
+*.apk
+*.aab
+*.ipa
+*.xcarchive
+
+# Logs
+logs/
+*.log
+npm-debug.log*
+yarn-debug.log*
+
+

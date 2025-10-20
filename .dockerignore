@@ -1,0 +1,52 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+*.so
+venv/
+env/
+.venv
+
+# Node
+node_modules/
+npm-debug.log
+yarn-error.log
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Git
+.git/
+.gitignore
+
+# Docs
+docs/
+*.md
+LICENSE
+
+# Frontend (no se usa en backend)
+frontend/
+
+# Mobile
+mobile/
+
+# Data (puede ser muy grande)
+backend/app/data/bible_rvr1909.json
+
+# Input files
+scripts/input/*.xml
+scripts/input/*.usfx
+scripts/input/*.usfm
+
+# Keep only split files if they exist
+!backend/app/data/bible_split/
+

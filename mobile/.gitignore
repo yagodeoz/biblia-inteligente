@@ -1,0 +1,19 @@
+# Keystores (NO SUBIR A GIT - contienen contraseñas)
+*.keystore
+*.jks
+key.properties
+
+# Certificados iOS
+*.p12
+*.mobileprovision
+*.cer
+
+# Builds
+*.apk
+*.aab
+*.ipa
+*.xcarchive
+
+# Recursos temporales
+resources/
+

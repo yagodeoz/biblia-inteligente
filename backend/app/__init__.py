@@ -1,0 +1,3 @@
+"""Biblia Inteligente API - Backend"""
+
+
